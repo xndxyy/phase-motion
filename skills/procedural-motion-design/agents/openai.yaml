@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procedural Motion Design"
+  short_description: "Direct, score, and verify a looping motion poster"
+  default_prompt: "Use $procedural-motion-design to turn my brief into an original looping film with a synchronized score and two compositions."

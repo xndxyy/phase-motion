@@ -1,0 +1,7 @@
+0 mobileTitle 0
+2 mobileSlats 3 144 2 59 144 3 59 144 3 59
+4 mobileLiquid 0
+6.5 mobileWires 2 420 9 146 360 14 4
+9 mobileShatter 2 16 4 216 4 4 340
+11 mobileOrbit 2 520 22 9 240 28 4
+14 mobileTitle 0

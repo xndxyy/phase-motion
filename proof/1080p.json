@@ -1,0 +1,167 @@
+{
+  "file": "PHASE_1080p60.mp4",
+  "bytes": 48808939,
+  "video": {
+    "width": 1920,
+    "height": 1080,
+    "pix_fmt": "yuv420p",
+    "duration": "16.000000",
+    "r_frame_rate": "60/1",
+    "nb_frames": "960",
+    "codec_name": "h264",
+    "color_range": "tv",
+    "color_space": "bt709",
+    "color_transfer": null,
+    "color_primaries": null,
+    "bit_rate": "24088110"
+  },
+  "sha256": "6b615f86d85c08cc76e0076cb667f7b3ac98e9892164a7e2db664c30e86016e0",
+  "audio": {
+    "codec_name": "aac",
+    "duration": "16.000000",
+    "channels": 2,
+    "sample_rate": "48000",
+    "bit_rate": "303108"
+  },
+  "listening_metrics": {
+    "decoded_samples_per_channel": 768000,
+    "ref_samples": 768000,
+    "reference_correlation": 0.99971,
+    "stereo_correlation": 0.94131,
+    "peak_dbfs": -2.10425,
+    "integrated_LUFS": -14.16,
+    "truepeak_dBTP": -2.1,
+    "LRA_LU": 2.1,
+    "pre_impact_dbfs": -77.58914,
+    "impact_dbfs": -10.96033,
+    "impact_contrast_dB": 66.62881,
+    "largest_10ms_rms_s": 9.0,
+    "seam_sample_step": 0.00958,
+    "seam_step_source": 0.00244,
+    "strongest_10ms_window_by_section_s": [
+      0.0,
+      2.0,
+      4.01,
+      6.5,
+      9.0,
+      11.01,
+      14.0
+    ]
+  },
+  "measured": {
+    "frames": 960,
+    "mean_luma_u8": {
+      "min": 9.1588,
+      "mean": 95.33446,
+      "median": 61.10562,
+      "max": 235.89969
+    },
+    "image_contrast_std_u8": {
+      "min": 0.40608,
+      "mean": 57.91004,
+      "median": 57.63588,
+      "max": 110.39725
+    },
+    "neighbor_rgb_mae_u8": {
+      "min": 0.02648,
+      "mean": 11.55023,
+      "median": 10.66737,
+      "max": 61.26683
+    },
+    "seam_rgb_mae_u8": 4.28268,
+    "loop_first_last_around_seam": [
+      4.04808,
+      4.09838,
+      4.08901,
+      4.28268,
+      4.13197,
+      4.11795,
+      4.13855
+    ],
+    "scene_cut_rgb_mae_u8": {
+      "2": 11.43122,
+      "4": 0.07391,
+      "6.5": 0.0495,
+      "9": 60.18996,
+      "11": 1.29565,
+      "14": 1.6095
+    },
+    "scarlet_fraction_before_at_after": [
+      0.00217,
+      0.73777,
+      0.69558,
+      3e-05
+    ],
+    "largest_change_times": [
+      [
+        1.8667,
+        61.26683
+      ],
+      [
+        9.0,
+        60.18996
+      ],
+      [
+        1.8833,
+        56.84756
+      ],
+      [
+        1.8167,
+        51.75146
+      ],
+      [
+        1.85,
+        51.22648
+      ],
+      [
+        3.8667,
+        49.80934
+      ],
+      [
+        3.8833,
+        49.60248
+      ],
+      [
+        1.8333,
+        48.36115
+      ],
+      [
+        1.7167,
+        48.12098
+      ],
+      [
+        1.75,
+        47.57372
+      ]
+    ],
+    "low_activity": [
+      3.9833,
+      4.0,
+      6.4833,
+      6.5,
+      6.5167,
+      6.5333,
+      6.55,
+      8.65,
+      8.6667,
+      8.8,
+      8.8167,
+      8.8333,
+      8.85,
+      8.8667,
+      8.8833,
+      8.9,
+      8.9167
+    ],
+    "per_section_mean_change_u8": [
+      12.81937,
+      12.84409,
+      11.74802,
+      7.18403,
+      12.64491,
+      16.24664,
+      6.00252
+    ]
+  },
+  "passed": true
+}

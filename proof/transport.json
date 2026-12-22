@@ -1,0 +1,26 @@
+{
+  "PHASE_4K60.mp4": {
+    "valid_sha256": true,
+    "60fps_timestamps": true,
+    "faststart": true,
+    "frames": 960,
+    "LUFS": -14.16,
+    "max_10ms_block_start": 9.0
+  },
+  "PHASE_1080p60.mp4": {
+    "valid_sha256": true,
+    "60fps_timestamps": true,
+    "faststart": true,
+    "frames": 960,
+    "LUFS": -14.16,
+    "max_10ms_block_start": 9.0
+  },
+  "PHASE_Mobile60.mp4": {
+    "valid_sha256": true,
+    "60fps_timestamps": true,
+    "faststart": true,
+    "frames": 960,
+    "LUFS": -14.16,
+    "max_10ms_block_start": 9.0
+  }
+}
